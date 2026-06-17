@@ -1,0 +1,22 @@
+{
+    "visibility_percentage": 92.45,
+    "attention_score": 62.17,
+    "compliance_score": 42.15,
+    "risk_level": "HIGH",
+    "absence_count": 1,
+    "multiple_face_events": 0,
+    "longest_absence_seconds": 6.59,
+    "average_absence_seconds": 6.59,
+    "timeline": [
+        {
+            "event": "ABSENT",
+            "start": 0.99,
+            "end": 7.58,
+            "duration": 6.59,
+            "severity": "MEDIUM"
+        }
+    ],
+    "focus_percentage": 85.61,
+    "focus_score": 9.61,
+    "looking_away_events": 38
+}
